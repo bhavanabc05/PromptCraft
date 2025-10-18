@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PromptCraft – Your AI Prompt Assistant</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🪄 PromptCraft</h1>
+      <p>Transform your rough idea into a perfect AI prompt.</p>
+
+      <textarea
+        id="userQuery"
+        placeholder="Type your question or task here..."
+      ></textarea>
+
+      <div class="options">
+        <label for="intent">Select Intent:</label>
+        <select id="intent">
+          <option value="general">General Help</option>
+          <option value="coding">Coding Help</option>
+          <option value="writing">Essay or Writing Help</option>
+          <option value="explanation">Concept Explanation</option>
+          <option value="idea">Idea Generation</option>
+        </select>
+
+        <label for="tone">Select Tone:</label>
+        <select id="tone">
+          <option value="neutral">Neutral</option>
+          <option value="friendly">Friendly</option>
+          <option value="professional">Professional</option>
+          <option value="detailed">Detailed</option>
+          <option value="concise">Concise</option>
+        </select>
+      </div>
+
+      <button id="generateBtn">Generate Prompt</button>
+
+      <div class="output">
+        <h2>✨ Generated Prompt</h2>
+        <p id="promptOutput">Your refined prompt will appear here.</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
